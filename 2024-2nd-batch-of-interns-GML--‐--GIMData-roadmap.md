@@ -49,6 +49,7 @@ Welcome to the 2024 internship program focused on bridging the GML and GIMData f
 - **Milestone:** Gain a deep understanding of GML file structure and content.
 - **Tasks:**
   - Document the GML file structure and its elements.
+  - Find out if z-value is supported in GML files.
   - Analyze example GML files to identify common patterns.
   - Explore existing open-source GML readers and writers.
 
@@ -101,6 +102,7 @@ Welcome to the 2024 internship program focused on bridging the GML and GIMData f
 - **Milestone:** Integrate knowledge from Phases 1 and 2.
 - **Tasks:**
   - Design the conversion workflow from GML to GIMData.
+  - If z-value is not supported in GML, convert 2D GML files to 3D GIMData.
   - Identify challenges and potential issues early.
   - Collaborate with peers to refine the approach.
 
