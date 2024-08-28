@@ -2,7 +2,7 @@
 
 ## Overview
 
-Welcome to the 2024 internship program focused on bridging the GML and GIMData file formats. This roadmap outlines the phases, milestones, and key tasks that will guide you through the internship. By the end of this program, you will have developed a robust understanding of C#, GML, and GIMData, culminating in a fully functional program that converts GML files into GIMData.
+Welcome to the 2024 internship program focused on bridging the GML and GIMData file formats. This roadmap outlines the phases, milestones, and key tasks that will guide you through the internship. By the end of this program, you will have developed a robust understanding of C#, GML, and GIMData, culminating in a fully functional program that converts GML files into GIMData and vice versa.
 
 ## Table of Contents
 
