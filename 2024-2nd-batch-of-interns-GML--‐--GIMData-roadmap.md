@@ -101,7 +101,7 @@ Welcome to the 2024 internship program focused on bridging the GML and GIMData f
 
 - **Milestone:** Integrate knowledge from Phases 1 and 2.
 - **Tasks:**
-  - Design the conversion workflow from GML to GIMData.
+  - Design the conversion workflow from GML to GIMData and vice versa.
   - If z-value is not supported in GML, convert 2D GML files to 3D GIMData.
   - Identify challenges and potential issues early.
   - Collaborate with peers to refine the approach.
