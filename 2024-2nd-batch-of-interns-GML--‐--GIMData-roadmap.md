@@ -40,7 +40,8 @@ Welcome to the 2024 internship program focused on bridging the GML and GIMData f
 
 - **Milestone:** Strengthen understanding of C# fundamentals.
 - **Tasks:**
-  - Complete assignments focused on Object-Oriented Programming (OOP).
+  - [Complete assignments focused on Object-Oriented Programming (OOP)].(https://docs.microsoft.com/en-us/dotnet/csharp/)
+
   - Study data structures in C# (e.g., lists, dictionaries, queues).
   - Practice file management in C#: reading/writing files, working with streams.
 
