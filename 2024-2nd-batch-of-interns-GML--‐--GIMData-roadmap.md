@@ -66,7 +66,7 @@ Welcome to the 2024 internship program focused on bridging the GML and GIMData f
 
 - **Milestone:** Develop a basic program to read and write GML files.
 - **Tasks:**
-  - Implement file I/O operations for GML files in C#.
+  - Create a react app that reads and displayed gml files.(https://github.com/adev3141/GIMInterns/wiki/React-GML-reader-page)
   - Validate the program against a variety of GML files.
   - Ensure the program adheres to clean code principles.
 
