@@ -11,7 +11,7 @@ Welcome to the 2024 internship program focused on bridging the GML and GIMData f
    - C# Basics
    - GML File Research
    - Reader/Writer Decision
-   - Program to Read/Write GML Files
+   - Basic c# and REACTJS Program to Read/Write GML Files
 2. [Phase 2: GIMData Exploration](#phase-2-gimdata-exploration)
    - Introduction to GIMData
    - 3D Data Storage in GIMData
@@ -66,7 +66,8 @@ Welcome to the 2024 internship program focused on bridging the GML and GIMData f
 
 - **Milestone:** Develop a basic program to read and write GML files.
 - **Tasks:**
-  - Create a react app that reads and displayed gml files.(https://github.com/adev3141/GIMInterns/wiki/React-GML-reader-page)
+  - Develop a react app that reads and displayed gml files.(https://github.com/adev3141/GIMInterns/wiki/React-GML-reader-page)
+  - Develop a c# app that reads gml files
   - Validate the program against a variety of GML files.
   - Ensure the program adheres to clean code principles.
 
