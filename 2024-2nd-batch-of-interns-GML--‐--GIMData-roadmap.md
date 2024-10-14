@@ -97,7 +97,7 @@ Welcome to the 2024 internship program focused on bridging the GML and GIMData f
   - Document insights and best practices for working with GIMData.
   - Share learnings with the team through wiki updates.
 
-## Phase 3: GML to GIMData Conversion
+## Phase 3: GML to GIMData Conversion (Pair development)
 
 ### 3.1 Merging Knowledge
 
