@@ -104,15 +104,26 @@ Welcome to the 2024 internship program focused on bridging the GML and GIMData f
 - **Milestone:** Integrate knowledge from Phases 1 and 2.
 - **Tasks:**
   - Design the conversion workflow from GML to GIMData and vice versa.
-  - If z-value is not supported in GML, convert 2D GML files to 3D GIMData.
+  - If z-value is not supported in GML, convert 2D GML files to 3D GIMData using the right GIMData elements.
   - Identify challenges and potential issues early.
   - Collaborate with peers to refine the approach.
+  - Once a correct GIMData is create from a GML file, test it out the correctness of the created GIMData by converting it to a GLB file using the existing converter in the GIMTransfer repo. Upload the glb file on the following viewer (https://gltf-viewer.donmccurdy.com).
 
-### 3.2 Program Development
+### 3.1 Merging Knowledge
 
-- **Milestone:** Develop the full-fledged conversion program.
+- **Milestone:** Integrate knowledge from Phases 1 and 2.
 - **Tasks:**
-  - Implement the conversion logic in C#.
+  - Design the conversion workflow from GML to GIMData and vice versa.
+  - If z-value is not supported in GML, convert 2D GML files to 3D GIMData using the right GIMData elements.
+  - Identify challenges and potential issues early.
+  - Collaborate with peers to refine the approach.
+  - Once a correct GIMData is create from a GML file, test it out the correctness of the created GIMData by converting it to a GLB file using the existing converter in the GIMTransfer repo. Upload the glb file on the following viewer (https://gltf-viewer.donmccurdy.com).
+
+### 3.2 BREP Format conversion
+
+- **Milestone:** Convert GIMData to BREP based file formats.
+- **Tasks:**
+  - Implement the conversion logic in C# from GIMData to STEP and IFC.
   - Test the program with various GML files.
   - Iterate based on feedback and testing results.
 
