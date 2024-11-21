@@ -30,7 +30,7 @@ Understand the basics of threads, processes, and why multithreading is important
 ### Resources
 - [Microsoft Documentation - Threads and Threading](https://learn.microsoft.com/en-us/dotnet/standard/threading/threads-and-threading)
 - [YouTube: Threading in C# for Beginners by Programming with Mosh](https://www.youtube.com/watch?v=e8x5ITOWtx4)
-
+- [Basics of multi threading systems](https://docs.oracle.com/cd/E19455-01/806-5257/6je9h032e/index.html)
 ---
 
 ## 2. Basics of Thread Management in C#
@@ -45,7 +45,7 @@ Learn how to create, manage, and manipulate threads in C#.
 - Joining and sleeping threads
 
 ### Resources
-- [C# Station: Threading in C#](http://csharp-station.com/Tutorial/Threading)
+- [C# Basics: Threading in C#](https://dotnettutorials.net/lesson/multithreading-in-csharp/)
 - **Book:** *C# 10 and .NET 6 – Modern Cross-Platform Development* by Mark Price (Threading chapter)
 
 ---
