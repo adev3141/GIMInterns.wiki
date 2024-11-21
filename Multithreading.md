@@ -29,7 +29,7 @@ Understand the basics of threads, processes, and why multithreading is important
 
 ### Resources
 - [Microsoft Documentation - Threads and Threading](https://learn.microsoft.com/en-us/dotnet/standard/threading/threads-and-threading)
-- [YouTube: Threading in C# for Beginners by Programming with Mosh](https://www.youtube.com/watch?v=e8x5ITOWtx4)
+- [YouTube: Threading basics](https://www.youtube.com/watch?v=gvQGKRlgop4)
 - [Basics of multi threading systems](https://docs.oracle.com/cd/E19455-01/806-5257/6je9h032e/index.html)
 ---
 
