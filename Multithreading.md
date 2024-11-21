@@ -31,6 +31,7 @@ Understand the basics of threads, processes, and why multithreading is important
 - [Microsoft Documentation - Threads and Threading](https://learn.microsoft.com/en-us/dotnet/standard/threading/threads-and-threading)
 - [YouTube: Threading basics](https://www.youtube.com/watch?v=gvQGKRlgop4)
 - [Basics of multi threading systems](https://docs.oracle.com/cd/E19455-01/806-5257/6je9h032e/index.html)
+
 ---
 
 ## 2. Basics of Thread Management in C#
@@ -80,7 +81,6 @@ Transition to the modern approach of managing threads using tasks.
 
 ### Resources
 - [Microsoft Docs - Task Parallel Library (TPL)](https://learn.microsoft.com/en-us/dotnet/standard/parallel-programming/task-parallel-library-tpl)
-- [Pluralsight: TPL in .NET](https://www.pluralsight.com/)
 
 ---
 
