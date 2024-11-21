@@ -12,8 +12,7 @@ This roadmap will guide you through learning multithreading in C# .NET, from the
 4. [Introduction to Task Parallel Library (TPL)](#introduction-to-task-parallel-library-tpl)
 5. [Asynchronous Programming and `async/await`](#asynchronous-programming-and-asyncawait)
 6. [Advanced Threading Concepts](#advanced-threading-concepts)
-7. [Practical Application and Testing](#practical-application-and-testing)
-8. [Continuous Learning](#continuous-learning)
+7. [Practical Application and GIM Example](#practical-application-and-testing)
 
 ---
 
@@ -118,31 +117,14 @@ Gain deeper insights into thread management and performance optimization.
 
 ---
 
-## 7. Practical Application and Testing
+## 7. Practical Application and GIM Example
 
 ### Objective
 Apply learned concepts in real-world scenarios.
 
 ### Key Topics
-- Implement producer-consumer patterns
-- Debugging multithreaded applications
-- Measuring performance and avoiding deadlocks
+- Deadlock and thread locking in GIM multi object uploading with Ali Hassan.
 
 ### Resources
 - [JetBrains Blog: Debugging Multithreaded Code](https://blog.jetbrains.com/dotnet/2020/03/24/debugging-multithreaded-applications/)
 - Hands-on Practice: LeetCode Problems (e.g., Dining Philosophers)
-
----
-
-## 8. Continuous Learning
-
-### Join Communities
-- [C# Corner](https://www.c-sharpcorner.com/)
-- [Stack Overflow (Multithreading tag)](https://stackoverflow.com/questions/tagged/multithreading)
-
-### Practice on Projects
-- Build a multi-threaded file downloader
-- Implement a thread-safe logging system
-
-### Advanced Reading
-- **Book:** *CLR via C#* by Jeffrey Richter
