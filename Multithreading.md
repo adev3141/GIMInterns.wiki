@@ -63,7 +63,7 @@ Learn how to handle race conditions and ensure thread safety.
 
 ### Resources
 - [Microsoft Docs - Synchronization Primitives](https://learn.microsoft.com/en-us/dotnet/standard/threading/overview-of-synchronization-primitives)
-- [YouTube: Thread Synchronization in C#](https://www.youtube.com/watch?v=pBKKp_pO7aA)
+- [YouTube: Thread Synchronization in C#](https://www.youtube.com/watch?v=Q1sRKlzsXTE)
 
 ---
 
